@@ -1,0 +1,15 @@
+; almacen.def : Declares the module parameters for the DLL.
+
+LIBRARY      "almacen"
+
+EXPORTS
+    ; Explicit exports can go here
+
+LoadFunciones	@1
+Initentrada		@2
+Initsalida		@3
+InitEstado		@4
+
+; Explicit exports can go here
+DllRegisterServer   @10 PRIVATE
+DllUnregisterServer	@11 PRIVATE

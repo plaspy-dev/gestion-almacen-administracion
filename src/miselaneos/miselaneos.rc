@@ -1,0 +1,248 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// Spanish resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ESN)
+#ifdef _WIN32
+LANGUAGE LANG_SPANISH, SUBLANG_SPANISH_MODERN
+#pragma code_page(1252)
+#endif //_WIN32
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,1
+ PRODUCTVERSION 1,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x2L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904e4"
+        BEGIN
+            VALUE "CompanyName", "TODO: <Company name>"
+            VALUE "FileDescription", "TODO: <File description>"
+            VALUE "FileVersion", "1.0.0.1"
+            VALUE "InternalName", "miselaneos.dll"
+            VALUE "LegalCopyright", "TODO: (c) <Company name>.  All rights reserved."
+            VALUE "OriginalFilename", "miselaneos.dll"
+            VALUE "ProductName", "TODO: <Product name>"
+            VALUE "ProductVersion", "1.0.0.1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1252
+    END
+END
+
+#endif    // Spanish resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+/////////////////////////////////////////////////////////////////////////////
+// Spanish (Colombia) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ESO)
+#ifdef _WIN32
+LANGUAGE LANG_SPANISH, SUBLANG_SPANISH_COLOMBIA
+#pragma code_page(1252)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ESN)\r\n"
+    "LANGUAGE 10, 3\r\n"
+    "#pragma code_page(1252)\r\n"
+    "#include ""res\\miselaneos.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "#include ""afxres.rc""     // Standard components\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_PRODUCTOSVIEW DIALOGEX 0, 0, 288, 228
+STYLE DS_SETFONT | WS_CHILD
+FONT 8, "MS Sans Serif", 0, 0, 0x0
+BEGIN
+    EDITTEXT        IDC_EPRODUCTO,53,11,91,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EUNIDAD,177,11,37,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDESCRIPCION,53,28,161,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "Aceptar",IDC_BACEPTAR,224,11,50,14
+    PUSHBUTTON      "Cancelar",IDC_BCANCELAR,224,28,50,14
+    CONTROL         "",IDC_LPRODUCTOS,"SysListView32",LVS_REPORT | LVS_SHOWSELALWAYS | LVS_ALIGNLEFT | WS_BORDER | WS_TABSTOP,7,48,274,173
+    LTEXT           "Producto",IDC_STATIC,12,14,30,8
+    LTEXT           "Unidad",IDC_STATIC,150,14,24,8
+    LTEXT           "Descripción",IDC_STATIC,12,32,38,8
+END
+
+IDD_TERCEROSVIEW DIALOGEX 0, 0, 355, 197
+STYLE DS_SETFONT | WS_CHILD
+FONT 8, "MS Sans Serif", 0, 0, 0x0
+BEGIN
+    EDITTEXT        IDC_ECODIGO,45,8,51,14,ES_AUTOHSCROLL | ES_NUMBER
+    EDITTEXT        IDC_ENOMBRE,128,8,67,14,ES_AUTOHSCROLL
+    COMBOBOX        IDC_CTIPO,218,8,48,30,CBS_DROPDOWN | CBS_AUTOHSCROLL | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_ECONTACTO,45,26,101,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_ETELEFONO,190,27,76,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIRECCION,45,44,221,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "Aceptar",IDC_BACEPTAR,284,15,50,14
+    PUSHBUTTON      "Cancelar",IDC_BCANCELAR,284,35,50,14
+    CONTROL         "",IDC_LTERCEROS,"SysListView32",LVS_REPORT | LVS_SHOWSELALWAYS | LVS_ALIGNLEFT | WS_BORDER | WS_TABSTOP,7,65,341,125
+    LTEXT           "Código",IDC_STATIC,12,11,23,8
+    LTEXT           "Nombre",IDC_STATIC,99,11,26,8
+    LTEXT           "Tipo",IDC_STATIC,198,11,15,8
+    LTEXT           "Contacto",IDC_STATIC,12,28,30,8
+    LTEXT           "Teléfono ",IDC_STATIC,150,30,31,8
+    LTEXT           "Dirección",IDC_STATIC,12,47,31,8
+END
+
+IDD_ALMACENESVIEW DIALOGEX 0, 0, 230, 207
+STYLE DS_SETFONT | WS_CHILD
+FONT 8, "MS Sans Serif", 0, 0, 0x0
+BEGIN
+    EDITTEXT        IDC_EALMACEN,55,12,95,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDESCRIPCION,55,30,96,14,ES_AUTOHSCROLL
+    LTEXT           "Almacen",IDC_STATIC,15,18,28,8
+    LTEXT           "Descripción",IDC_STATIC,15,33,38,8
+    PUSHBUTTON      "Aceptar",IDC_BACEPTAR,165,12,50,14
+    PUSHBUTTON      "Cancelar",IDC_BCANCELAR,165,30,50,14
+    CONTROL         "",IDC_LCALMACEN,"SysListView32",LVS_REPORT | LVS_ALIGNLEFT | WS_BORDER | WS_TABSTOP,7,52,216,148
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Toolbar
+//
+
+IDR_ALMACEN TOOLBAR  16, 15
+BEGIN
+    BUTTON      ID_BATRAS
+    BUTTON      ID_SALMACEN
+    BUTTON      ID_CBALMACEN
+    BUTTON      ID_BIR
+    BUTTON      ID_BRESUMEN
+    BUTTON      ID_BVER
+    BUTTON      ID_STRASLADOS
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDR_ALMACEN             BITMAP                  "res\\toolbar1.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    IDD_PRODUCTOSVIEW, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 281
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 221
+    END
+
+    IDD_TERCEROSVIEW, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 348
+        TOPMARGIN, 4
+        BOTTOMMARGIN, 190
+    END
+
+    IDD_ALMACENESVIEW, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 223
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 200
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+#endif    // Spanish (Colombia) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ESN)
+LANGUAGE 10, 3
+#pragma code_page(1252)
+#include "res\miselaneos.rc2"  // non-Microsoft Visual C++ edited resources
+#include "afxres.rc"     // Standard components
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

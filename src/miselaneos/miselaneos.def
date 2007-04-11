@@ -1,0 +1,14 @@
+; miselaneos.def : Declares the module parameters for the DLL.
+
+LIBRARY      "miselaneos"
+
+EXPORTS
+    ; Explicit exports can go here
+   LoadFunciones	@1
+   Initproductos	@2
+   Initterceros		@3
+   Initalmacenes	@4
+
+; Explicit exports can go here
+DllRegisterServer   @10 PRIVATE
+DllUnregisterServer	@11 PRIVATE
