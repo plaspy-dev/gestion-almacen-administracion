@@ -61,7 +61,7 @@ The isolated Windows test uses the procedure above. Its assertions check that th
 
 ### History
 
-April 11, 2007, recovered desktop source snapshot. The source date came from the warehouse archive and was recorded at noon UTC. The 2026 reconstruction records the bilingual README and build exclusions in the initial tree. It adds the v145 solution and local fixture, leaves the original project files alongside it and turns off the old product activation by default.
+April 11, 2007, recovered desktop source snapshot, with build and dependency notes added on November 17, 2026. The source date came from the warehouse archive and was recorded at noon UTC. The 2026 reconstruction records the bilingual README and build exclusions in the initial tree. It adds the v145 solution and local fixture, leaves the original project files alongside it and turns off the old product activation by default.
 
 ### Support
 
@@ -137,7 +137,7 @@ La prueba aislada de Windows sigue los pasos anteriores. Comprueba que la aplica
 
 ### Historial
 
-11 de abril de 2007, fuentes de escritorio recuperadas. La fecha de fuentes procede del respaldo de almacén y se registró al mediodía UTC. La reconstrucción de 2026 registra el README bilingüe y las exclusiones en el árbol inicial. Agrega la solución v145 y los datos de prueba, conserva los proyectos originales al lado y desactiva la activación antigua por defecto.
+11 de abril de 2007, fuentes de escritorio recuperadas, con notas de compilación y dependencias agregadas el 17 de noviembre de 2026. La fecha de fuentes procede del respaldo de almacén y se registró al mediodía UTC. La reconstrucción de 2026 registra el README bilingüe y las exclusiones en el árbol inicial. Agrega la solución v145 y los datos de prueba, conserva los proyectos originales al lado y desactiva la activación antigua por defecto.
 
 ### Soporte
 
