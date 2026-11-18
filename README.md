@@ -51,17 +51,23 @@ Remove-Item Env:MYSQL_ROOT_PASSWORD,Env:ALMACEN_DEMO_PASSWORD
 
 ### Layout
 
-`src/Template/Template.cpp` starts the program. `src/Template/MasterProveedoresView.cpp` queries the catalogs and manages the on-screen list. `src/almacen/`, `src/miselaneos/` and `src/Administrador/` contain the module projects. `src/appt/` supplies application settings. `vendor/` contains the recovered common projects. `compat/` supplies the Windows theme header bridge. `demo/` holds table definitions and invented data.
+`src/Template/Template.cpp` starts the program. `src/Template/MasterProveedoresView.cpp` queries the catalogs and manages the on-screen list. `src/almacen/`, `src/miselaneos/` and `src/Administrador/` contain the module projects. `src/appt/` supplies application settings. `vendor/` contains the recovered common projects. `compat/` supplies the Windows theme header bridge. `demo/` holds table definitions and invented data. `docs/media/` contains the test captures.
 
 ### Verification
 
 The recorded automation used dynamic loopback ports and the same fictional schema. The documented PowerShell launcher uses the separate Compose recipe.
 
-The isolated Windows test uses the procedure above. Its assertions check that the desktop queries both catalogs and displays a product in the form. The supplier form in the archive does not persist that list.
+On November 19, 2026 three exports of the earlier reconstruction ran the build command `msbuild gestion-almacen-administracion.sln /t:Rebuild /m:3 /nr:false /nologo /p:Configuration=Release /p:Platform=Win32 /p:PreferredToolArchitecture=x64 "/p:MySqlSdkDir=$sdk"` on Windows 11 and connected to disposable MySQL 5.7.44 on loopback. After signing in, Master de proveedores read both catalogs and added one fictional product to the form. The archived Accept button does not save the list. The other modules were built and not exercised. The screenshots come from a separate run of the earlier reconstruction using the fictional sample schema.
+
+### Screenshots
+
+![Fictional product added to the supplier form](docs/media/supplier-catalog.png)
+
+![Selecting the fictional supplier and adding a product](docs/media/supplier-catalog.gif)
 
 ### History
 
-April 11, 2007, recovered desktop source snapshot, with build and dependency notes added on November 17, 2026. The source date came from the warehouse archive and was recorded at noon UTC. The 2026 reconstruction records the bilingual README and build exclusions in the initial tree. It adds the v145 solution and local fixture, leaves the original project files alongside it and turns off the old product activation by default.
+April 11, 2007, recovered desktop source snapshot, with build and dependency notes added on November 17, 2026 and the bilingual catalog walkthrough on November 18, 2026. The source date came from the warehouse archive and was recorded at noon UTC. The 2026 reconstruction records the bilingual README and build exclusions in the initial tree. It adds the v145 solution and local fixture, leaves the original project files alongside it and turns off the old product activation by default.
 
 ### Support
 
@@ -127,17 +133,23 @@ Remove-Item Env:MYSQL_ROOT_PASSWORD,Env:ALMACEN_DEMO_PASSWORD
 
 ### Estructura
 
-`src/Template/Template.cpp` inicia el programa. `src/Template/MasterProveedoresView.cpp` consulta los catálogos y maneja la lista en pantalla. `src/almacen/`, `src/miselaneos/` y `src/Administrador/` contienen los módulos. `src/appt/` configura la aplicación. `vendor/` contiene los proyectos comunes. `compat/` adapta el encabezado de temas de Windows. `demo/` guarda las tablas y los datos inventados.
+`src/Template/Template.cpp` inicia el programa. `src/Template/MasterProveedoresView.cpp` consulta los catálogos y maneja la lista en pantalla. `src/almacen/`, `src/miselaneos/` y `src/Administrador/` contienen los módulos. `src/appt/` configura la aplicación. `vendor/` contiene los proyectos comunes. `compat/` adapta el encabezado de temas de Windows. `demo/` guarda las tablas y los datos inventados. `docs/media/` contiene las capturas de prueba.
 
 ### Verificación
 
 La automatización registrada usó puertos dinámicos en la interfaz local y el mismo esquema ficticio. El lanzador de PowerShell de la guía usa la receta de Compose por separado.
 
-La prueba aislada de Windows sigue los pasos anteriores. Comprueba que la aplicación consulte ambos catálogos y muestre un producto en el formulario. La vista de proveedores del respaldo carece de guardado para esa lista.
+El 19 de noviembre de 2026 se compilaron tres copias de la reconstrucción anterior con `msbuild gestion-almacen-administracion.sln /t:Rebuild /m:3 /nr:false /nologo /p:Configuration=Release /p:Platform=Win32 /p:PreferredToolArchitecture=x64 "/p:MySqlSdkDir=$sdk"` en Windows 11. Usó un MySQL 5.7.44 desechable en loopback. Después de iniciar sesión, Master de proveedores leyó ambos catálogos y agregó un producto ficticio al formulario. El botón Aceptar archivado carece de guardado. Los otros módulos se compilaron y quedaron fuera de la prueba. Las capturas provienen de una ejecución separada de la reconstrucción anterior con el esquema ficticio de ejemplo.
+
+### Capturas
+
+![Producto ficticio agregado al formulario de proveedores](docs/media/supplier-catalog.png)
+
+![Selección del proveedor ficticio y adición de un producto](docs/media/supplier-catalog.gif)
 
 ### Historial
 
-11 de abril de 2007, fuentes de escritorio recuperadas, con notas de compilación y dependencias agregadas el 17 de noviembre de 2026. La fecha de fuentes procede del respaldo de almacén y se registró al mediodía UTC. La reconstrucción de 2026 registra el README bilingüe y las exclusiones en el árbol inicial. Agrega la solución v145 y los datos de prueba, conserva los proyectos originales al lado y desactiva la activación antigua por defecto.
+11 de abril de 2007, fuentes de escritorio recuperadas, con notas de compilación y dependencias agregadas el 17 de noviembre de 2026 y el recorrido bilingüe por el catálogo el 18 de noviembre de 2026. La fecha de fuentes procede del respaldo de almacén y se registró al mediodía UTC. La reconstrucción de 2026 registra el README bilingüe y las exclusiones en el árbol inicial. Agrega la solución v145 y los datos de prueba, conserva los proyectos originales al lado y desactiva la activación antigua por defecto.
 
 ### Soporte
 
